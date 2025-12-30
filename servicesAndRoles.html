@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services & Roles</title>
+    <link rel = "stylesheet" type="text/css" href = "home.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,
+    100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,
+    700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+</head>
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="home.html"><img src="images/fitzoneLogo.jpg" height="100"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="">Services</a></li>
+                    <li><a href="facilities.html">Facilities</a></li>
+                    <li><a href="membershipDisplay.php">Memberships</a></li>
+                    <li><a href="contactUs.html">Contact</a></li>
+                    <li><a href="aboutUs.html">About</a></li>
+                    <li><a href="blogs.php">Blogs</a></li>
+                    <li><a href="customerRegistration.php">Register</a></li>
+                    <li><a href="login.php">Login</a></li>
+                    
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+       <h1>Services and Roles</h1>
+    </section>
+     <!--For the section services-->
+     <section class ="services">
+        <h1>Services we offer</h1>
+        <p>Experience excellence with us — we proudly offer a range of services 
+            designed to meet your every need, delivered with passion, precision, and care</p>
+        <div class ="row">
+            <div class="service-col">
+                <h3>Trained Coaches</h3>
+                <p>One-on-one coaching with certified trainers who craft 
+                    custom workout plans to match your goals—whether it’s weight loss, 
+                    muscle gain, or endurance. Expect guidance, 
+                    technique refinement,to keep you on track.
+                </p>
+                <a href="trainerDisplay.php" class="hero-btn red-btn">View Coaches</a>
+            </div>
+            <div class="service-col">
+                <h3>Group Fitness Classses</h3>
+                <p>High-energy sessions like Zumba, BodySculpt, or Yoga, led by expert instructors. These classes blend 
+                    fun and fitness, catering to all levels, and foster a supportive community vibe to keep you motivated.
+                </p>
+                <a href="classDisplay.php" class="hero-btn red-btn">View Classes</a>
+            </div>
+            <div class="service-col">
+                <h3>Nutrition Councelling </h3>
+                <p>Personalized meal planning and dietary advice 
+                    from nutrition experts. This service helps you fuel your body right,
+                     aligning your eating habits with your fitness objectives for optimal results.
+                </p>
+                <a href="" class="hero-btn red-btn">View More</a>
+            </div>
+            <div class="service-col">
+                <h3>Cardio Training Circuits</h3>
+                <p>Guided circuits using treadmills, rowers, dumbbells, and more, blending 
+                    heart-pumping cardio with muscle-building exercises. 
+                    Ideal for burning calories (500-900 per session) and boosting full-body strength
+                </p>
+                <a href="" class="hero-btn red-btn">View More</a>
+            </div>
+            
+        </div>
+        
+    </section>
+    <!--Section for roles -->
+    <section class="roles">
+        <h1>Our Gym Roles</h1>
+        <p>At our Fitzone Club, our gym roles weave a tapestry of transformation to fuel
+            a collective pulse of unstoppable journey.
+        </p>
+        <div class ="row">
+            <div class="roles-col">
+                <img src="images/gymManager.jpg"/>
+                <div class="layer">
+                    <h3>MANAGER</h3>
+                    <p>Oversees all the  aspects of fitness facility, including customer and staff management</p>
+                </div>
+            </div>
+            <div class="roles-col">
+                <img src="images/frontManager.jpg"/>
+                <div class="layer">
+                    <h3>FRONT DESK</h3>
+                    <p>Supervises front desk and customer services handling inquiries and complaints</p>
+                </div>
+            </div>
+            <div class="roles-col">
+                <img src="images/staffTrainer.jpg"/>
+                <div class="layer">
+                    <h3>TRAINERS</h3>
+                    <p>Teach proper excercising techniques and evaluate member's fitness levels</p>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+    
+  
+    
+    <!--Section for footer-->
+    <section class="footer">
+        
+        <h4>About Us</h4>
+        
+        <p>At FitZone Fitness Club, we’re committed to transforming lives through 
+            innovative fitness solutions,<br> a welcoming community, and personalized guidance.
+            FitZone Fitness Club is where your <br>fitness dreams take flight—blending
+             state-of-the-art equipment, a vibrant community.
+        </p>
+        <div class="icons">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-linkedin"></i>
+        </div>
+        <p>Made with <i class="fa-solid fa-heart"></i> by Gamith Ranasinghe</p>
+
+
+    </section>
+    <!--Used for toggle menu javascript-->
+    <script>
+        var navLinks = document.getElementById("navLinks");
+        function showMenu(){
+            navLinks.style.right ="0";
+        }
+        function hideMenu(){
+            navLinks.style.right ="-200px";
+        }
+    </script>
+    
+</body>
+</html>
+
+

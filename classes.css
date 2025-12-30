@@ -1,0 +1,110 @@
+
+.staffRow {
+    display: flex;               /* Use flexbox to align the items horizontally */
+    flex-wrap: wrap;              /* Allow items to wrap when there's no space */
+    gap: 20px;                    /* Adds space between the cards */
+    margin-top: 20px;
+    margin-left:40px;
+    width: 100%;
+}
+
+.class {
+    border: 2px solid #ff4466;
+    border-radius: 50px;
+    width: 30%;                  /* Set width for the cards */
+    padding: 5px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.class img {
+    width: 100%;
+    display: block;
+    margin: auto;
+    border-radius:50%;
+    border:1px solid black;
+}
+
+.formContainer {
+    padding: 15px;
+    
+}
+
+.formContainer label {
+    display: block;
+    font-family: "Poppins",sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color:#443;
+    margin-top: 10px;
+}
+
+.formContainer input {
+    width: 90%;
+    padding: 8px;
+    border: 1px solid #161616;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-family:"Poppins",sans-serif;
+    text-align:center;
+}
+
+.formContainer input[type="submit"] {
+    width: 100%;
+    background-color:red;
+    color: white;
+    font-family: "Poppins",sans-serif;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 15px;
+}
+.formContainer input:hover[type="submit"]{
+    background-color:#ff4466;
+}
+.formContainer textarea{
+    height:90px;
+    padding:10px;
+    width:90%;
+    border:1px solid #443;
+    border-radius:5px;
+    margin-bottom:10px;
+    font-family: "Poppins",sans-serif;
+    text-align: center;
+    
+    
+}
+
+.formContainer input[type="submit"]:hover {
+    background-color: #ff4466;
+}
+@media (max-width: 700px) {
+    .staffRow {
+        flex-direction: column; /* Stack cards vertically */
+        margin-left: 10px; /* Reduce margin for small screens */
+        gap: 15px;
+    }
+
+    .class {
+        width: 90%;           /* Making each card take most of the screen width */
+        border-radius: 20px;  /* Slightly reduce the radius for smaller screens */
+        margin: auto;         /* Centering  the cards */
+    }
+
+    .formContainer input,
+    .formContainer textarea {
+        width: 100%;          /* Full width input/textarea for better readability */
+    }
+
+    .formContainer input[type="submit"] {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .class img {
+        width: 80%;           /* Slightly smaller image on mobile */
+        margin: 10px auto;
+    }
+}
+

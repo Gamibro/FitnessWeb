@@ -1,0 +1,118 @@
+
+.container{
+    width:80%;
+    margin: 50px auto;
+    text-align:center;
+}
+.h2{
+    color:#333;
+    margin-bottom:20px;
+    
+}
+.membershipBox{
+    background-color: white;
+    padding:15px;
+    border-radius:10px;
+    border:2px solid #ff4466;
+    box-shadow: 2px 2px 10px  rgba(0,0,0,0.1);
+    margin:20px auto;
+    width: 60%;
+    text-align: left;
+}
+.membershipContent{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:white;
+
+}
+.membershipDetails{
+    width:200%;
+}
+.membershipBox label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+    color:#424242;
+    font-family:"Poppins",sans-serif;
+    font-size:14px;
+}
+
+.membershipBox input,.membershipBox textarea {
+    width: 95%;
+    font-family:"Poppins",sans-serif;
+    padding: 8px;
+    border: 1px solid black;
+    border-radius: 5px;
+    color:#424242;
+}
+.membershipImage img{
+    width:100%;
+    float: right;
+   
+
+}
+.payNow{
+    background-color:red;
+    color:white;
+    padding:10px 15px;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:15px;
+    width:95%;
+    
+}
+.payNow:hover{
+    background-color: #ff4466;
+}
+.title h1{
+    margin-bottom:20px;
+    font-family:Arial, Helvetica, sans-serif;
+    color:rgba(255, 255, 255, 0.938);
+    background-color:black;
+    padding:20px;
+    font-size:25px;
+
+}
+@media (max-width: 700px) {
+    .membershipBox {
+      width: 90%;
+      padding: 10px;
+    }
+  
+    .membershipContent {
+      flex-direction: column; /* Stack form and image vertically */
+      align-items: flex-start;
+    }
+  
+    .membershipDetails {
+      width: 100%; /* Make the form full width */
+    }
+  
+    .membershipBox label {
+      font-size: 13px;
+    }
+  
+    .membershipBox input,
+    .membershipBox textarea {
+      font-size: 12px;
+      padding: 10px;
+    }
+  
+    .payNow {
+      font-size: 15px;
+      padding: 12px;
+    }
+  
+    .membershipImage img {
+      width: 100%;
+      margin-top: 20px;
+    }
+  
+    .title h1 {
+      font-size: 20px;
+      padding: 15px;
+    }
+  }
+  
+

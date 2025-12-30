@@ -1,0 +1,143 @@
+  body{
+    background-image:url(images/login.jpg);
+    background-repeat: no-repeat;
+      background-size: 1400px 700px;   
+  }
+  
+  #cTitleContainer h1{
+        color:orangered;   
+        font-family:Arial, Helvetica, sans-serif; 
+        font-size:50px;  
+        justify-content: center;
+        align-items: center;
+        display: flex;
+    }
+     
+    .cFormContainer{
+        margin: 10px auto;
+        display:flex;
+        justify-content: center;
+        align-items: center;
+        width:500px;
+        height: 400px;
+        border-radius: 20px;
+    }
+   #inputContainer input{
+    border:1px solid black;
+    height:40px;
+    font-size:10pt;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    
+    
+
+   }
+   #submitContainer input{
+    height:40px;
+    font-size:10pt;
+    background-color: green;
+    color:white;
+    width:430px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    cursor:pointer;
+   }
+   #resetContainer input{
+    height:40px;
+    font-size:10pt;
+    background-color:orange;
+    color:white;
+    width:430px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    cursor:pointer;
+
+   }
+   #registerCustomer{
+    color:orangered;
+    text-decoration: none;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    float:left;
+    font-size:12px;
+    font-weight: bold;
+   }
+   #updateContainer input{
+    height:40px;
+    font-size:10pt;
+    background-color:orangered;
+    color:white;
+    width:430px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    cursor:pointer;
+
+   }
+   #registerStaff{
+    color:orangered;
+    text-decoration:none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size:12px;
+    float:right;
+    font-weight: bold;
+   }
+   #homeLink{
+    color:orangered;
+    text-decoration:none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size:12px;
+    font-weight: bold;
+    
+   }
+   #homeLink:hover,#registerStaff:hover, #registerCustomer:hover{
+    text-decoration:underline;
+   }
+   @media (max-width: 700px) {
+    body {
+        background-size: cover; /* Adjusts the background image to fit smaller screens */
+        padding: 10px;
+    }
+
+    #cTitleContainer h1 {
+        font-size: 32px; /* Smaller title font for smaller screens */
+        text-align: center;
+    }
+
+    .cFormContainer {
+        width: 100%; /* Take the full width of the screen */
+        height: auto;
+        padding: 20px;
+        flex-direction: column;
+        box-sizing: border-box;
+    }
+
+    #inputContainer input,
+    #submitContainer input,
+    #updateContainer input,
+    #resetContainer input,
+    select#loginRole {
+        width: 80%;
+        max-width: 80%;
+        box-sizing: border-box;
+        margin-left:50px;
+    }
+
+    #registerCustomer,
+    #registerStaff {
+        float: none;
+        display: inline-block;
+        width: 100%;
+        text-align: center;
+        margin: 5px 0;
+    }
+
+    #homeLink {
+        justify-content: center;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    form p {
+        margin: 10px 0;
+    }
+}
+
+  

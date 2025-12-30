@@ -1,0 +1,128 @@
+
+.container{
+    width:80%;
+    margin: 50px auto;
+    text-align:center;
+}
+.h2{
+    color:#333;
+    margin-bottom:20px;
+    
+}
+.trainerBox{
+    background-color:white;
+    padding:10px;
+    border-radius:10px;
+    border:2px solid #ff4466;
+    /* box-shadow: 2px 2px 10px  rgba(240, 65, 65, 0.9); */
+    margin: 20px auto;
+    width: 90%;
+    text-align: left;
+}
+.trainerContent{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:white;
+
+}
+.trainerDetails{
+    width:200%;
+}
+.trainerBox label {
+    font-weight: bold;
+    display: block;
+    margin-top: 15px;
+    color: #424242;
+    font-size:16px;
+    font-weight: bold;
+    font-family:"Poppins",sans-serif;
+}
+
+.trainerBox input,.trainerBox textarea {
+    width: 100%;
+    font-family: "Poppins",sans-serif;
+    padding: 12px;
+    font-size:15px;
+    border: 1px solid #443;
+    border-radius: 10px;
+   
+}
+.trainerImage img {
+    width: 660px;
+    height: 560px; 
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 20px auto;
+    border-radius: 5px;
+}
+
+#trainerTitle{
+    color:white;
+    font-size:30px;
+    text-align:center;
+    margin-top:20px;
+    font-family:cursive;
+    width:50%;
+    background-color:black;
+}
+@media(max-width:960px) {
+
+    .container {
+        width: 95%;
+        padding: 10px;
+    }
+
+    .trainerBox {
+        width: 100%;
+        padding: 15px;
+        margin: 15px auto;
+    }
+
+    .trainerContent {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .trainerDetails {
+        width: 100%;
+    }
+
+    .trainerBox input,
+    .trainerBox textarea {
+        width: 100%;
+        font-size: 12px;
+        line-height: 1.6;
+       
+    }
+    .trainerBox input{
+        padding: 10px;
+    }
+    .trainerBox textArea{
+        padding:15px 5;
+    }
+
+    .trainerBox label {
+        font-size: 14px;
+    }
+
+    .trainerImage img {
+        width: 95%;
+        max-width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 3; /* Landscape ratio */
+        object-fit: cover;
+        margin-bottom: 20px;
+        border-radius: 20px;
+    }
+    
+    
+
+    #trainerTitle {
+        width: 90%;
+        font-size: 22px;
+        padding: 10px;
+    }
+}
+
+

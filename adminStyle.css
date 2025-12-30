@@ -1,0 +1,144 @@
+
+.box {
+    background-color: black;
+    padding: 20px;
+    border-radius: 5px;
+    margin: 50px 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+#title{
+    font-family:"Poppins",sans-serif;
+    color:white;
+    font-size:10px;
+}
+#button{
+    display: flex;
+    gap:10px;
+}
+#button a {
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    background-color: white;
+    font-size: 14px;
+    padding: 10px;
+    color: black;
+    border-radius: 5px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+#button a:hover {
+    background-color: #ff4466;
+    color: white;
+}
+
+.inquiryTable {
+    width: 98%; 
+    margin: 50px auto; 
+    border-collapse: collapse;
+    
+}
+
+.inquiryTable th, .inquiryTable td {
+    border: 2px solid #ff4466;
+    padding: 10px;
+    text-align: center;
+    color: black;
+    font-family: "Poppins",sans-serif;
+    font-size:15px;
+
+    
+}
+
+.inquiryTable th {
+    font-weight: bold;
+}
+.inquiryTable td{
+    line-height: 1.7;
+}
+
+.inquiryTable tr:nth-child(even) {
+    background-color: white;
+}
+
+.inquiryTable tr:nth-child(odd) {
+    background-color: white;
+} 
+.inquiryTable td a {
+    
+    text-decoration: none;
+    color:red;
+    font-weight: bold;
+}
+
+.inquiryTable td a:hover {
+    text-decoration: underline;
+ 
+}
+button[type ="submit"]{
+    padding:5px;
+    background-color:red;
+    color:white;
+    border-radius: 50px;
+    cursor:pointer;
+}
+button[type ="submit"]:hover{
+    background-color: #ff4466;
+}
+select{
+    width:100px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+@media(max-width: 700px) {
+    .box {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #button {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    #button a {
+        width: 100%;
+        text-align: center;
+        font-size:12px;
+    }
+    
+    #title h1 {
+        font-size: 22px;
+        text-align: center;
+    }
+    
+    .inquiryTable, .inquiryTable th, .inquiryTable td {
+        font-size: 12px;
+        padding: 5px;
+        line-height: 1.6;
+    }
+    
+    .inquiryTable {
+        width: 100%;
+        overflow-x: auto;
+        display: block;
+    }
+    
+    button[type="submit"] {
+        padding: 5px 10px;
+        font-size: 12px;
+    }
+    
+    select {
+        width: 90px;
+        font-size: 12px;
+    }
+    
+   
+}
+    
+

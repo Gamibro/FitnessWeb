@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel = "stylesheet" type="text/css" href = "home.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,
+    100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,
+    700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+</head>
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="home.html"><img src="images/fitzoneLogo.jpg"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="servicesAndRoles.html">Services</a></li>
+                    <li><a href="">Facilities</a></li>
+                    <li><a href="membershipDisplay.php">Memberships</a></li>
+                    <li><a href="contactUs.html">Contact</a></li>
+                    <li><a href="aboutUs.html">About</a></li>
+                    <li><a href="blogs.php">Blogs</a></li>
+                    <li><a href="customerRegistration.php">Register</a></li>
+                    <li><a href="login.php">Login</a></li>
+                    
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+       <h1>Our Facilities</h1>
+    </section>
+
+    <section class="facilities">
+        <!-- <h1>Our Facilities</h1>
+        <p>FitZone Fitness Club boasts cutting-edge, state-of-the-art equipment, engineered to 
+            elevate every rep, stride, and stretch into a masterpiece of modern fitness.
+        </p> -->
+        <div class="row">
+            <div class="facilities-col">
+                <img src="images/smartTreadmills.jpg" />
+                <h3>FitZone Smart Treadmills</h3>
+                <p>Sleek treadmills with HD touchscreens that stream 
+                    virtual trails, track your pace, and adjust incline dynamically for a 
+                    next-level run.
+                </p>
+            </div>
+            <div class="facilities-col">
+                <img src="images/stateEquipment.jpg" />
+                <h3>FitZone Power Sleds</h3>
+                <p>Heavy-duty sleds with magnetic resistance settings, 
+                    built for explosive strength training and versatile indoor/outdoor use.
+                </p>
+            </div>
+            <div class="facilities-col">
+                <img src="images/poweracks.webp" />
+                <h3>AI-Driven Power Racks</h3>
+                <p>Strength stations with sensors that tweak 
+                    resistance, monitor reps, and suggest form 
+                    tweaks in real time for precision lifting.
+                </p>
+            </div>
+            
+        </div>
+        <div class="row">
+            <div class="facilities-col">
+                <img src="images/motionTrainer.jpg" />
+                <h3>Precor Adaptive Motion Trainer</h3>
+                <p>Sleek treadmills with HD touchscreens that stream 
+                    virtual trails, track your pace, and adjust incline dynamically for a 
+                    next-level run.
+                </p>
+            </div>
+            <div class="facilities-col">
+                <img src="images/wattBike.jpg" />
+                <h3>WattBike AtomX</h3>
+                <p>Smart indoor cycling bike with electromagnetic resistance, 
+                    real-time gear shifting, and integration with virtual ride platforms like Zwift.
+                </p>
+            </div>
+            <div class="facilities-col">
+                <img src="images/lockerRooms.jpg" />
+                <h3>Locker Rooms with Amenities</h3>
+                <p> Place for people to store clothes and 
+                    belongings in lockers, and take showers. 
+                    Some offer saunas, steam rooms, or 
+                    recovery zones.
+                </p>
+            </div>
+            
+        </div>
+    </section>
+    
+    
+    <!--Section for footer-->
+    <section class="footer">
+        
+        <h4>About Us</h4>
+        
+        <p>At FitZone Fitness Club, we’re committed to transforming lives through 
+            innovative fitness solutions,<br> a welcoming community, and personalized guidance.
+            FitZone Fitness Club is where your <br>fitness dreams take flight—blending
+             state-of-the-art equipment, a vibrant community.
+        </p>
+        <div class="icons">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-linkedin"></i>
+        </div>
+        <p>Made with <i class="fa-solid fa-heart"></i> by Gamith Ranasinghe</p>
+
+
+    </section>
+    <!--Used for toggle menu javascript-->
+    <script>
+        var navLinks = document.getElementById("navLinks");
+        function showMenu(){
+            navLinks.style.right ="0";
+        }
+        function hideMenu(){
+            navLinks.style.right ="-200px";
+        }
+    </script>
+    
+</body>
+</html>
+
